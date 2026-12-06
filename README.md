@@ -20,16 +20,6 @@ i love learning how things work, taking them apart (sometimes literally), and pu
 - 🎮 Unity and game development
 - 🧩 UI/UX, 3D modeling and digital experiments
 
-### some things i've made
-
-- **UQU Arts — Rewaa** · a digital exhibition platform
-- **Hand Tracker** · experimenting with computer vision
-- **Signal in the Static** · a little creative experiment
-
-### currently learning / getting into
-
-always something new. lately: AI, interactive technology, and finding more ways to make physical spaces and digital systems work together.
-
 ---
 
 *too curious to stay in one lane. too many ideas, not enough tabs open.* ♡
